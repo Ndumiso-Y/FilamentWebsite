@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+import Seo from '../components/Seo';
 import { seoData } from '../data/seoData';
 import { leadership, partnerBench } from '../data/team';
 
@@ -31,10 +31,7 @@ const imageMap = {
 export default function PeoplePage() {
   return (
     <>
-      <Helmet>
-        <title>{seoData.people.title}</title>
-        <meta name="description" content={seoData.people.description} />
-      </Helmet>
+      <Seo {...seoData.people} />
 
       {/* 1. HEADER SECTION */}
       <section className="pt-32 pb-24 bg-slate-950 text-white relative overflow-hidden">
@@ -61,9 +58,11 @@ export default function PeoplePage() {
             {leadership.map((person, idx) => (
               <div key={idx} className="flex flex-col text-center">
                 <div className="w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden border-4 border-slate-100 shadow-md bg-slate-50">
-                  <img 
-                    src={imageMap[person.image]} 
-                    alt={person.name} 
+                  <img
+                    src={imageMap[person.image]}
+                    alt={person.name}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
                   />
                 </div>
@@ -103,9 +102,11 @@ export default function PeoplePage() {
               <div key={idx} className="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col hover:shadow-md transition-shadow">
                 <div className="p-8 text-center border-b border-slate-100 relative">
                   <div className="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-slate-50 bg-slate-100">
-                    <img 
-                      src={imageMap[person.image]} 
-                      alt={person.name} 
+                    <img
+                      src={imageMap[person.image]}
+                      alt={person.name}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
                     />
                   </div>

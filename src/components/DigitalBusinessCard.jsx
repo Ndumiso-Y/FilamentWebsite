@@ -11,7 +11,7 @@ import {
   ArrowLeft,
 } from 'lucide-react';
 import Logo from '../assets/Filament-logo.png';
-import CardImage from '../assets/images/CardImage.png';
+import CardImage from '../assets/images/optimized/CardImage.webp';
 import { digitalCards } from '../data/digitalCards';
 
 const homeUrl = 'https://www.filament-transformation.com';

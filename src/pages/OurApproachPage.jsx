@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+import Seo from '../components/Seo';
 import { RefreshCw, LayoutTemplate, Layers, AlertCircle, TrendingUp, Anchor, CheckCircle } from 'lucide-react';
 import { seoData } from '../data/seoData';
 import { tocSteps } from '../data/methodologies';
@@ -6,10 +6,7 @@ import { tocSteps } from '../data/methodologies';
 export default function OurApproachPage() {
   return (
     <>
-      <Helmet>
-        <title>{seoData.ourApproach.title}</title>
-        <meta name="description" content={seoData.ourApproach.description} />
-      </Helmet>
+      <Seo {...seoData.ourApproach} />
 
       {/* 1. HEADER SECTION */}
       <section className="pt-32 pb-24 bg-slate-950 text-white relative overflow-hidden">

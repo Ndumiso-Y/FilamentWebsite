@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+import Seo from '../components/Seo';
 import { Building2, Users, Shield, Target } from 'lucide-react';
 import { seoData } from '../data/seoData';
 
@@ -7,10 +7,7 @@ import AboutHeroImg from '../assets/images/optimized/filament-underground-produc
 export default function AboutPage() {
   return (
     <>
-      <Helmet>
-        <title>{seoData.about.title}</title>
-        <meta name="description" content={seoData.about.description} />
-      </Helmet>
+      <Seo {...seoData.about} />
       
       {/* 1. HERO SECTION */}
       <section className="pt-32 pb-24 bg-slate-950 text-white relative overflow-hidden">
