@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+import Seo from '../components/Seo';
 import { Mail, GraduationCap, Briefcase, Info } from 'lucide-react';
 import { seoData } from '../data/seoData';
 
@@ -7,10 +7,7 @@ import OfficeImg from '../assets/images/optimized/OfficeOverseeMine.webp';
 export default function ContactPage() {
   return (
     <>
-      <Helmet>
-        <title>{seoData.contact.title}</title>
-        <meta name="description" content={seoData.contact.description} />
-      </Helmet>
+      <Seo {...seoData.contact} />
 
       {/* 1. HERO SECTION */}
       <section className="pt-32 pb-24 bg-slate-950 text-white relative overflow-hidden">

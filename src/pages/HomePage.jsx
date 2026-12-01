@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet-async';
+import Seo from '../components/Seo';
 import { ChevronRight } from 'lucide-react';
 import { seoData } from '../data/seoData';
 import { siteConfig } from '../data/siteConfig';
@@ -10,10 +10,7 @@ import HeroMobileImg from '../assets/images/optimized/filament-hero-mobile.webp'
 export default function HomePage() {
   return (
     <>
-      <Helmet>
-        <title>{seoData.home.title}</title>
-        <meta name="description" content={seoData.home.description} />
-      </Helmet>
+      <Seo {...seoData.home} />
       
       {/* 1. HERO SECTION */}
       <section className="relative min-h-[85svh] md:min-h-screen flex items-start md:items-center justify-start overflow-hidden bg-slate-950">

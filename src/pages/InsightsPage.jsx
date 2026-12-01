@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+import Seo from '../components/Seo';
 import { Target, Search, Clock, Activity, BarChart, Users, BookOpen, GraduationCap } from 'lucide-react';
 import { seoData } from '../data/seoData';
 
@@ -20,10 +20,7 @@ export default function InsightsPage() {
 
   return (
     <>
-      <Helmet>
-        <title>{seoData.insights.title}</title>
-        <meta name="description" content={seoData.insights.description} />
-      </Helmet>
+      <Seo {...seoData.insights} />
 
       {/* 1. HERO SECTION */}
       <section className="pt-32 pb-24 bg-slate-950 text-white relative overflow-hidden">
@@ -95,8 +92,10 @@ export default function InsightsPage() {
             <div className="order-2 lg:order-1 relative">
               <div className="absolute inset-0 bg-filament-blue/5 rounded-2xl transform -translate-x-4 translate-y-4"></div>
               <img 
-                src={ReviewingImg} 
-                alt="Operations improvement team reviewing" 
+                src={ReviewingImg}
+                alt="Operations improvement team reviewing"
+                loading="lazy"
+                decoding="async"
                 className="relative rounded-2xl shadow-xl w-full object-cover border border-slate-200"
               />
             </div>
@@ -169,8 +168,10 @@ export default function InsightsPage() {
 
           <div className="max-w-4xl mx-auto bg-slate-900 rounded-2xl overflow-hidden shadow-2xl border border-white/10">
             <img 
-              src={ActionImg} 
-              alt="Operational Excellence In Action" 
+              src={ActionImg}
+              alt="Operational Excellence In Action"
+              loading="lazy"
+              decoding="async"
               className="w-full h-64 object-cover grayscale opacity-80"
             />
             <div className="p-8 text-center bg-filament-blue">
@@ -211,8 +212,10 @@ export default function InsightsPage() {
             
             <div className="relative">
               <img 
-                src={GradExposureImg} 
-                alt="Graduate exposure learning environment" 
+                src={GradExposureImg}
+                alt="Graduate exposure learning environment"
+                loading="lazy"
+                decoding="async"
                 className="relative rounded-2xl shadow-xl w-full object-cover border border-slate-200"
               />
               <div className="absolute -bottom-6 -right-6 bg-filament-orange text-white p-6 rounded-xl shadow-lg max-w-xs hidden sm:block">
@@ -319,8 +322,10 @@ export default function InsightsPage() {
             <div className="lg:col-span-4 text-center lg:text-left">
               <div className="w-48 h-48 mx-auto lg:mx-0 mb-6 rounded-full overflow-hidden border-4 border-slate-700">
                 <img 
-                  src={RudyImg} 
-                  alt="Dr Rudy Phillis" 
+                  src={RudyImg}
+                  alt="Dr Rudy Phillis"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover grayscale"
                 />
               </div>

@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+import Seo from '../components/Seo';
 import { Activity, Target, TrendingUp, Award, ShieldCheck } from 'lucide-react';
 import { seoData } from '../data/seoData';
 import { capabilities, services, disciplines } from '../data/capabilities';
@@ -17,10 +17,7 @@ export default function WhatWeDoPage() {
 
   return (
     <>
-      <Helmet>
-        <title>{seoData.whatWeDo.title}</title>
-        <meta name="description" content={seoData.whatWeDo.description} />
-      </Helmet>
+      <Seo {...seoData.whatWeDo} />
       
       {/* 1. HEADER SECTION */}
       <section className="pt-32 pb-20 bg-slate-950 text-white relative overflow-hidden">
@@ -88,8 +85,10 @@ export default function WhatWeDoPage() {
             <div className="relative">
               <div className="absolute inset-0 bg-filament-orange/5 rounded-2xl transform translate-x-4 translate-y-4"></div>
               <img 
-                src={OpReadinessImg} 
-                alt="Operational readiness and team training" 
+                src={OpReadinessImg}
+                alt="Operational readiness and team training"
+                loading="lazy"
+                decoding="async"
                 className="relative rounded-2xl shadow-xl w-full object-cover border border-slate-200"
               />
             </div>
